@@ -197,7 +197,10 @@ Cookie: ...
        }
      },
      "depends": {
-       "dependency-1": {"type": "recommended", "version": ">2,<2.3.2"}
+       "dependency-1": {
+         "type": "recommended",
+         "version": ">2,<2.3.2"
+       }
      }
    }
  },
