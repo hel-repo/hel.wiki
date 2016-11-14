@@ -27,7 +27,7 @@ Response
 </th>
 </tr>
 <tr>
-<td>
+<td valign="top">
 <pre>
 POST /auth HTTP/1.1
 ...
@@ -38,7 +38,7 @@ POST /auth HTTP/1.1
  "action": "register"}
 </pre>
 </td>
-<td>
+<td valign="top">
 <pre>
 HTTP/1.1 200 OK
 ...
@@ -51,7 +51,7 @@ HTTP/1.1 200 OK
 </td>
 </tr>
 <tr>
-<td>
+<td valign="top">
 <pre>
 POST /auth HTTP/1.1
 ...
@@ -62,7 +62,7 @@ POST /auth HTTP/1.1
  "action": "register"}
 </pre>
 </td>
-<td>
+<td valign="top">
 <pre>
 HTTP/1.1 400 Bad Request
 ...
@@ -104,7 +104,7 @@ Response
 </th>
 </tr>
 <tr>
-<td>
+<td valign="top">
 <pre>
 POST /auth HTTP/1.1
 ...
@@ -114,7 +114,7 @@ POST /auth HTTP/1.1
  "action": "log-in"}
 </pre>
 </td>
-<td>
+<td valign="top">
 <pre>
 HTTP/1.1 200 OK
 Set-Cookie: auth_tkt;...
@@ -128,7 +128,7 @@ Set-Cookie: auth_tkt;...
 </td>
 </tr>
 <tr>
-<td>
+<td valign="top">
 <pre>
 POST /auth HTTP/1.1
 ...
@@ -138,7 +138,7 @@ POST /auth HTTP/1.1
  "action": "log-in"}
 </pre>
 </td>
-<td>
+<td valign="top">
 <pre>
 HTTP/1.1 400 Bad Request
 ...
@@ -178,7 +178,7 @@ Response
 </th>
 </tr>
 <tr>
-<td>
+<td valign="top">
 <pre>
 POST /auth HTTP/1.1
 Cookie: auth_tkt;...
@@ -187,7 +187,7 @@ Cookie: auth_tkt;...
 {"action": "log-out"}
 </pre>
 </td>
-<td>
+<td valign="top">
 <pre>
 HTTP/1.1 200 OK
 Set-Cookie: ...
