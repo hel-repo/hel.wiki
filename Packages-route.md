@@ -205,7 +205,7 @@ Cookie: ...
    }
  },
  "screenshots": {
-   "http://example.com/image-1.png": "Description of the image"
+   "http://example.com/image-1.png": "Img"
  }
 }
 </pre>
