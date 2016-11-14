@@ -1,6 +1,6 @@
 We use so-called auth tickets that authorize you to the app. Those are just `auth_tkt` cookies.
 
-### Registration
+## Registration
 Send `POST` request to `/auth` with the following body template:
 
 ```json
@@ -10,7 +10,7 @@ Send `POST` request to `/auth` with the following body template:
  "action": "register"}
 ```
 
-#### Responses
+### Responses
 
 Status            | Comment
 :-----------------|:-----------------------------
@@ -76,7 +76,7 @@ HTTP/1.1 400 Bad Request
 </table>
 
 
-### Signing in
+## Signing in
 Send a `POST` request to `/auth` with the following body template:
 
 ```json
@@ -85,7 +85,7 @@ Send a `POST` request to `/auth` with the following body template:
  "action": "log-in"}
 ```
 
-#### Responses
+### Responses
 
 Status            | Comment
 :-----------------|:-----------------------
@@ -151,7 +151,7 @@ HTTP/1.1 400 Bad Request
 </tr>
 </table>
 
-### Signing out
+## Signing out
 **Requires authorization**.
 
 Send a `POST` request to `/auth` with the following body template:
@@ -160,7 +160,7 @@ Send a `POST` request to `/auth` with the following body template:
 {"action": "log-out"}
 ```
 
-#### Responses
+### Responses
 
 Status   | Comment
 :--------|:------------------------
