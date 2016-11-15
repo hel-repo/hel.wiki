@@ -1,10 +1,12 @@
 Welcome to the hel wiki!
 
 # Pages
-* [Authorization](https://github.com/hel-repo/hel/wiki/Auth)
-  * [Registration](https://github.com/hel-repo/hel/wiki/Auth#registration)
-  * [Signing in](https://github.com/hel-repo/hel/wiki/Auth#signing-in)
-  * [Signing out](https://github.com/hel-repo/hel/wiki/Auth#signing-out)
-* [`/packages` route](https://github.com/hel-repo/hel/wiki/Packages-route)
-  * [Package list](https://github.com/hel-repo/hel/wiki/Packages-route#package-list)
-  * [Create a package](https://github.com/hel-repo/hel/wiki/Packages-route#create-a-package)
+* Routes and views
+  * [Authorization](https://github.com/hel-repo/hel/wiki/Auth)
+    * [Registration](https://github.com/hel-repo/hel/wiki/Auth#registration)
+    * [Signing in](https://github.com/hel-repo/hel/wiki/Auth#signing-in)
+    * [Signing out](https://github.com/hel-repo/hel/wiki/Auth#signing-out)
+  * [`/packages` route](https://github.com/hel-repo/hel/wiki/Packages-route)
+    * [Package list](https://github.com/hel-repo/hel/wiki/Packages-route#package-list)
+    * [Create a package](https://github.com/hel-repo/hel/wiki/Packages-route#create-a-package)
+* [Package model](https://github.com/hel-repo/hel/wiki/Package-model)
