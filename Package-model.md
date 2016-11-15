@@ -329,7 +329,7 @@ When the package has been created (UTC).
 </pre>
 </td>
 <td>
-The last time the package has been updated.
+The last time the package has been updated (UTC).
 </td>
 </tr>
 </table>
