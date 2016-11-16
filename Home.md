@@ -14,3 +14,4 @@ Welcome to the hel wiki!
     * [Delete a package](https://github.com/hel-repo/hel/wiki/Package-route#delete-a-package)
     * [Update a package](https://github.com/hel-repo/hel/wiki/Package-route#update-a-package)
 * [Package model](https://github.com/hel-repo/hel/wiki/Package-model)
+* [Access Control](https://github.com/hel-repo/hel/wiki/Access-Control)
