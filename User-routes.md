@@ -186,3 +186,8 @@ HTTP/1.1 200 OK
 </td>
 </tr>
 </table>
+
+# Changes
+Version | Changes
+-------:|:--------------------------------------------
+`3.0.0` | Added metadata to the result of `Users:GET`.
