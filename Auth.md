@@ -201,3 +201,8 @@ Set-Cookie: ...
 </td>
 </tr>
 </table>
+
+### Changes
+Version | Changes
+-------:|:---------------------------------
+`3.0.1` | Reissue tickets on every request.
