@@ -61,7 +61,7 @@ HTTP/1.1 200 OK
 </table>
 
 
-### Changes
+# Changes
 Version | Changes
 -------:|:----------------------------------------
 `3.0.0` | Move field `logged_in` out of the route.
