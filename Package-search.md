@@ -29,5 +29,8 @@ Param name          | Type  | Description
 
 # Changes
 Version | Changes
--------:|:---------------------------------------------------------------
+-------:|:---------------------
 `3.1.0` | Added param `owners`.
+
+# See Also
+* [`/packages` route](https://github.com/hel-repo/hel/wiki/Packages-route)
