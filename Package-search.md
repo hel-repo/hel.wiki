@@ -25,3 +25,9 @@ Param name          | Type  | Description
 `dependency`        | `mtp` | Param format: `name[:<version>[:<type>]]`. Packages that list the value as a dependency of the latest version
 `screen_url`        | `mtp` | Image URL
 `screen_desc`       | `sph` | Image description
+
+
+# Changes
+Version | Changes
+-------:|:---------------------------------------------------------------
+`3.1.0` | Added param `owners`.
