@@ -16,7 +16,7 @@ Context    | Method   | Action  | Target          | Permissions       | Comment
 `*`        | None     | `DENY`  | `~banned`       | `pkg_create`      | Disallow creating new packages.
 `*`        | None     | `DENY`  | `~banned`       | `ALL_PERMISSIONS` | Disallow remaining permissions.
 
-### Changes
+# Changes
 Version | Changes
 -------:|:----------------------
 `3.1.0` | Added group `~banned`.
