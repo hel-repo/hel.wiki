@@ -1,7 +1,7 @@
 There are three types of responses the API can send.
 
 ## No content response
-No data is sent. Check the status code.
+No body is sent. Check the status code.
 
 ## Exception response
 This response is sent on user (`4xx`) or server (`5xx`) error.
