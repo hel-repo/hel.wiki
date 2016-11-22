@@ -7,7 +7,7 @@ Name     | Type              | Comment
 :--------|:------------------|:-------------------------------------------------
 `offset` | Integer, optional | Zero-based offset from the beginning of the list.
 
-TODO: search
+See the [package search](https://github.com/hel-repo/hel/wiki/Package-search) page for additional parameters.
 
 ### Responses
 
@@ -93,7 +93,7 @@ HTTP/1.1 200 OK
 </table>
 
 ## Create a package
-**Requires authorization**.
+**Requires authorization**. [Has an ACE](https://github.com/hel-repo/hel/wiki/Access-Control).
 
 Send a `POST` request to `/packages`.
 
@@ -142,6 +142,8 @@ Send a `POST` request to `/packages`.
  }
 }
 ```
+
+See the [package model](https://github.com/hel-repo/hel/wiki/Package-model) page for more details.
 
 ### Responses
 
@@ -227,3 +229,8 @@ HTTP/1.1 201 Created
 Version | Changes
 -------:|:----------------------------------------------------
 `3.0.0` | Renamed `data.data` to `data.list` (`Packages:GET`).
+
+# See Also
+* [`/packages/:name` route](https://github.com/hel-repo/hel/wiki/Package-route)
+* [Package model](https://github.com/hel-repo/hel/wiki/Package-model)
+* [Packages search](https://github.com/hel-repo/hel/wiki/Package-search)
