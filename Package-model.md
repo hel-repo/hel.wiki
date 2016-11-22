@@ -333,3 +333,9 @@ The last time the package has been updated (UTC).
 </td>
 </tr>
 </table>
+
+
+### Changes
+Version | Changes
+-------:|:--------------------------
+`3.0.0` | Removed `stats.downloads`.
