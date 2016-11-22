@@ -3,7 +3,9 @@ I should admit, this is the dumbiest route in the app. Nonetheless, this page de
 Send a `GET` request to `/profile`.
 
 ### Responses
+
 Status   | Comment
+:--------|:-------
 `200 OK` |
 
 <table>
