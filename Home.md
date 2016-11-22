@@ -20,3 +20,7 @@ Welcome to the hel wiki!
   * [Current session](https://github.com/hel-repo/hel/wiki/Current-session)
 * [Package model](https://github.com/hel-repo/hel/wiki/Package-model)
 * [Access Control](https://github.com/hel-repo/hel/wiki/Access-Control)
+* [API Responses](https://github.com/hel-repo/hel/wiki/API-Responses)
+  * [No content response](https://github.com/hel-repo/hel/wiki/API-Responses#no-content-response)
+  * [Exception response](https://github.com/hel-repo/hel/wiki/API-Responses#exception-response)
+  * [Success response](https://github.com/hel-repo/hel/wiki/API-Responses#success-response)
