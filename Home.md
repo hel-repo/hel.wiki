@@ -8,6 +8,7 @@ Welcome to the hel wiki!
     * [Signing out](https://github.com/hel-repo/hel/wiki/Auth#signing-out)
   * [`/packages` route](https://github.com/hel-repo/hel/wiki/Packages-route)
     * [Package list](https://github.com/hel-repo/hel/wiki/Packages-route#package-list)
+      * [Package search](https://github.com/hel-repo/hel/wiki/Package-search)
     * [Create a package](https://github.com/hel-repo/hel/wiki/Packages-route#create-a-package)
   * [`/packages/:name` route](https://github.com/hel-repo/hel/wiki/Package-route)
     * [Retrieve a package](https://github.com/hel-repo/hel/wiki/Package-route#retrieve-a-package)
