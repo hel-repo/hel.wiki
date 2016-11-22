@@ -17,5 +17,6 @@ Welcome to the hel wiki!
     * [Get user info](https://github.com/hel-repo/hel/wiki/User-routes#get-user-info)
     * [Delete a user](https://github.com/hel-repo/hel/wiki/User-routes#delete-a-user)
     * [List users](https://github.com/hel-repo/hel/wiki/User-routes#list-users)
+  * [Current session](https://github.com/hel-repo/hel/wiki/Current-session)
 * [Package model](https://github.com/hel-repo/hel/wiki/Package-model)
 * [Access Control](https://github.com/hel-repo/hel/wiki/Access-Control)
