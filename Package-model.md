@@ -339,3 +339,7 @@ The last time the package has been updated (UTC).
 Version | Changes
 -------:|:--------------------------
 `3.0.0` | Removed `stats.downloads`.
+
+# See Also
+* [`/packages` route](https://github.com/hel-repo/hel/wiki/Packages-route)
+* [`/packages/:name` route](https://github.com/hel-repo/hel/wiki/Package-route)
