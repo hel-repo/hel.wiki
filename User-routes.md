@@ -65,6 +65,43 @@ HTTP/1.1 404 Not Found
 </tr>
 </table>
 
+## Delete a user
+**Requires authorization**.
+
+Send a `DELETE` request to `/users/:name`.
+
+### Responses
+
+Status           | Comment
+:----------------|:--------------------------
+`201 No Content` | User deleted successfully.
+
+<table>
+<tr>
+<th>
+Request
+</th>
+<th>
+Response
+</th>
+</tr>
+<tr>
+<td valign="top">
+<pre>
+DELETE /users/nickname
+Cookie: ...
+...
+</pre>
+</td>
+<td valign="top">
+<pre>
+HTTP/1.1 201 No Content
+...
+</pre>
+</td>
+</tr>
+</table>
+
 ## List users
 Send a `GET` request to `/users`. The query parameters are:
 
