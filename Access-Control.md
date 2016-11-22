@@ -13,3 +13,5 @@ Context    | Method   | Action  | Target          | Permissions       | Comment
 `Packages` | `POST`   | `ALLOW` | `Authenticated` | `pkg_create`      | Allow to create a package.
 `Users`    | `GET`    | `ALLOW` | `Everyone`      | `user_list`       | Allow to retrieve the list of users.
 `User`     | `GET`    | `ALLOW` | Theirselves     | `user_get`        | Allow to retrieve the user details.
+`*`        | None     | `DENY`  | `~banned`       | `pkg_create`      | Disallow creating new packages.
+`*`        | None     | `DENY`  | `~banned`       | `ALL_PERMISSIONS` | Disallow remaining permissions.
