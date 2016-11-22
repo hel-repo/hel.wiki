@@ -222,3 +222,8 @@ HTTP/1.1 201 Created
 </td>
 </tr>
 </table>
+
+# Changes
+Version | Changes
+-------:|:----------------------------------------------------
+`3.0.0` | Renamed `data.data` to `data.list` (`Packages:GET`).
