@@ -62,7 +62,7 @@ HTTP/1.1 404 Not Found
 </table>
 
 ## Delete a package
-**Requires authorization**.
+**Requires authorization**. [Has an ACE](https://github.com/hel-repo/hel/wiki/Access-Control).
 
 Send a `DELETE` request to `/packages/:name`.
 
@@ -98,9 +98,9 @@ HTTP/1.1 204 No Content
 </table>
 
 ## Update a package
-**Requires authorization**.
+**Requires authorization**. [Has an ACE](https://github.com/hel-repo/hel/wiki/Access-Control)
 
-Send a `PATCH` request to `/packages/:name`. The body should contain the parts of package to update.
+Send a `PATCH` request to `/packages/:name`. The body should contain the parts of package to update. See the [package model](https://github.com/hel-repo/hel/wiki/Package-model) for details.
 
 Set the value to `null` to remove a version, file, dependency, or screenshot.
 
@@ -190,3 +190,6 @@ HTTP/1.1 400 Bad Request
 Version | Changes
 -------:|:--------------------------------------------------
 `3.0.3` | Refactored the code of package update route a bit.
+
+# See Also
+* [Package model](https://github.com/hel-repo/hel/wiki/Package-model)
