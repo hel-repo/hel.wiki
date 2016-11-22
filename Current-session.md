@@ -65,3 +65,6 @@ HTTP/1.1 200 OK
 Version | Changes
 -------:|:----------------------------------------
 `3.0.0` | Move field `logged_in` out of the route.
+
+# See Also
+* [Authorization](https://github.com/hel-repo/hel/wiki/Auth)
