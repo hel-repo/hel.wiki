@@ -186,7 +186,7 @@ HTTP/1.1 400 Bad Request
 </table>
 
 
-### Changes
+# Changes
 Version | Changes
 -------:|:--------------------------------------------------
 `3.0.3` | Refactored the code of package update route a bit.
