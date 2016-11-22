@@ -27,3 +27,9 @@ This is sent on `2xx` responses.
  "version": "...",  // The API version
  "logged_in": false}
 ```
+
+# Changes
+### Changes
+Version | Changes
+-------:|:------------------------
+`3.0.0` | Added unified responses.
