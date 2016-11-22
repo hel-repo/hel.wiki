@@ -1,7 +1,7 @@
 This page describes both the `/users` and `/users/:name` routes.
 
 ## Get user info
-**Requires authorization**.
+**Requires authorization**. [Has an ACE](https://github.com/hel-repo/hel/wiki/Access-Control).
 
 Send a `GET` request to `/users/:name`.
 
