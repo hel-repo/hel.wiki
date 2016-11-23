@@ -25,12 +25,13 @@ Param name          | Type  | Description
 `dependency`        | `mtp` | Param format: `name[:<version>[:<type>]]`. Packages that list the value as a dependency of the latest version
 `screen_url`        | `mtp` | Image URL
 `screen_desc`       | `sph` | Image description
+`q`                 | `sph` | Generic search query (occurence of search words in package documents).
 
 
 # Changes
 Version | Changes
--------:|:---------------------
-`3.1.0` | Added param `owners`.
+-------:|:---------------------------
+`3.1.0` | Added params `owners`, `q`.
 
 # See Also
 * [`/packages` route](https://github.com/hel-repo/hel/wiki/Packages-route)
