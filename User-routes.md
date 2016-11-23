@@ -102,6 +102,68 @@ HTTP/1.1 201 No Content
 </tr>
 </table>
 
+## Update a user
+**Requires authorization**. [Has an ACE](https://github.com/hel-repo/hel/wiki/Access-Control).
+
+Send a `PATCH` request to `/users/:name`. The body should contain `nickname` and/or `groups`.
+
+### Responses
+Status            | Comment
+:-----------------|:-------------------------------
+`204 No Content`  | Successfully updated.
+`400 Bad Request` | The provided data is malformed.
+
+<table>
+<tr>
+<th>
+Request
+</th>
+<th>
+Response
+</th>
+</tr>
+<tr>
+<td valign="top">
+<pre>
+PATCH /users/nickname HTTP/1.1
+Cookie: ...
+...
+
+{"nickname": "new-nick",
+ "groups": ["new-group"]}
+</pre>
+</td>
+<td valign="top">
+<pre>
+HTTP/1.1 204 No Content
+...
+</pre>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<pre>
+PATCH /users/nickname HTTP/1.1
+Cookie: ...
+...
+
+{"nickname": ""}
+</pre>
+</td>
+<td valign="top">
+<pre>
+HTTP/1.1 400 Bad Request
+...
+
+{"success": false,
+ "code": 400,
+ ...
+}
+</pre>
+</td>
+</tr>
+</table>
+
 ## List users
 Send a `GET` request to `/users`. The query parameters are:
 
@@ -190,4 +252,5 @@ HTTP/1.1 200 OK
 # Changes
 Version | Changes
 -------:|:--------------------------------------------
+`3.1.0` | Wrapped the user update code.
 `3.0.0` | Added metadata to the result of `Users:GET`.
