@@ -228,6 +228,7 @@ HTTP/1.1 201 Created
 # Changes
 Version | Changes
 -------:|:----------------------------------------------------
+`3.1.0` | Now checks for JSON validity.
 `3.0.0` | Renamed `data.data` to `data.list` (`Packages:GET`).
 
 # See Also
