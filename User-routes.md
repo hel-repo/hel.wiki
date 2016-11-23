@@ -75,6 +75,7 @@ Send a `DELETE` request to `/users/:name`.
 Status           | Comment
 :----------------|:--------------------------
 `201 No Content` | User deleted successfully.
+`404 Not Found`  |
 
 <table>
 <tr>
@@ -100,6 +101,21 @@ HTTP/1.1 201 No Content
 </pre>
 </td>
 </tr>
+<tr>
+<td valign="top">
+<pre>
+DELETE /users/no-such-user HTTP/1.1
+Cookie: ...
+...
+</pre>
+</td>
+<td valign="top">
+<pre>
+HTTP/1.1 404 Not Found
+...
+</pre>
+</td>
+</tr>
 </table>
 
 ## Update a user
@@ -112,6 +128,7 @@ Status            | Comment
 :-----------------|:-------------------------------
 `204 No Content`  | Successfully updated.
 `400 Bad Request` | The provided data is malformed.
+`404 Not Found`   |
 
 <table>
 <tr>
@@ -159,6 +176,23 @@ HTTP/1.1 400 Bad Request
  "code": 400,
  ...
 }
+</pre>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<pre>
+PATCH /users/no-such-user HTTP/1.1
+Cookie: ...
+...
+
+{}
+</pre>
+</td>
+<td valign="top">
+<pre>
+HTTP/1.1 404 Not Found
+...
 </pre>
 </td>
 </tr>
@@ -251,6 +285,6 @@ HTTP/1.1 200 OK
 
 # Changes
 Version | Changes
--------:|:--------------------------------------------
-`3.1.0` | Wrapped the user update code.
+-------:|:-------------------------------------------------------------------------------
+`3.1.0` | Wrapped the user update code. Views check for JSON validity and user existence.
 `3.0.0` | Added metadata to the result of `Users:GET`.
