@@ -121,14 +121,22 @@ HTTP/1.1 404 Not Found
 ## Update a user
 **Requires authorization**. [Has an ACE](https://github.com/hel-repo/hel/wiki/Access-Control).
 
-Send a `PATCH` request to `/users/:name`. The body should contain `nickname` and/or `groups`.
+Send a `PATCH` request to `/users/:name`. The body should contain fields to update.
+
+### Body
+Field name | Admin-only | Comment
+:----------|:----------:|:------------------------------------------
+`nickname` | Yes        | User nickname.
+`groups`   | Yes        | User groups.
+`password` | No         | User password (will be hashed and stored).
 
 ### Responses
 Status            | Comment
-:-----------------|:-------------------------------
+:-----------------|:------------------------------------------------------------
 `204 No Content`  | Successfully updated.
 `400 Bad Request` | The provided data is malformed.
 `404 Not Found`   |
+`403 Forbidden`   | Tried to update admin-only fields without admin permissions.
 
 <table>
 <tr>
@@ -286,5 +294,6 @@ HTTP/1.1 200 OK
 # Changes
 Version | Changes
 -------:|:-------------------------------------------------------------------------------
+`3.2.0` | User password can be changed now.
 `3.1.0` | Wrapped the user update code. Views check for JSON validity and user existence.
 `3.0.0` | Added metadata to the result of `Users:GET`.
