@@ -120,12 +120,10 @@ Send a `POST` request to `/packages`.
    "1.0.0": {
      "files": {
        "http://example.com/file1": {
-         "dir": "/usr/bin",
-         "name": "program.lua"
+         "path": "/usr/bin/program.lua"
        },
        "http://example.com/file2": {
-         "dir": "/usr/lib",
-         "name": "libprogram.lua"
+         "path": "/usr/lib/libprogram.lua"
        },
        ...
      },
@@ -190,12 +188,10 @@ Cookie: ...
    "1.0.0": {
      "files": {
        "http://example.com/file1": {
-         "dir": "/usr/bin",
-         "name": "program.lua"
+         "path": "/usr/bin/program.lua"
        },
        "http://example.com/file2": {
-         "dir": "/usr/lib",
-         "name": "libprogram.lua"
+         "path": "/usr/lib/libprogram.lua"
        }
      },
      "depends": {
@@ -228,6 +224,7 @@ HTTP/1.1 201 Created
 # Changes
 Version | Changes
 -------:|:----------------------------------------------------
+`3.3.0` | Deprecated `dir` and `name`. Added `path`.
 `3.1.0` | Now checks for JSON validity.
 `3.0.0` | Renamed `data.data` to `data.list` (`Packages:GET`).
 
