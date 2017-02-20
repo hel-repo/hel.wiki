@@ -14,16 +14,13 @@
     "0.0.1": {
       "files": {
          "http://example.com/file1": {
-           "dir": "/lib",
-           "name": "filename1"
+           "path": "/lib/filename1"
          },
          "http://example.com/file2": {
-           "dir": "/bin",
-           "name": "filename2"
+           "path": "/bin/filename2"
          },
          "http://example.com/file3": {
-           "dir": "/lib/super-program-data",
-           "name": "filename3"
+           "path": "/lib/super-program-data/filename3"
         }
       },
       "depends": {
@@ -155,7 +152,7 @@ The package versions.
 </pre>
 </td>
 <td>
-A version of the package. The [Semantic Versioning](http://semver.org) must be used.
+A version of the package. The <a href="http://semver.org">Semantic Versioning</a> must be used.
 </td>
 </tr>
 <tr>
@@ -185,21 +182,33 @@ The URL to file.
 </pre>
 </td>
 <td>
-The *directory* where the file will be downloaded. Don't add the trailing slash.
+The <i>directory</i> where the file will be downloaded.
+
+<b>Deprecated, will be removed in hel@4.0.0.</b> Use <code>path</code> instead.
 </td>
 </tr>
 <tr>
 <td>
 <pre>
-         "name": "file.lua"
+         "name": "file.lua",
+</pre>
+</td>
+<td>
+The name of the file. Must not end in slash.
+
+<b>Deprecated, will be removed in hel@4.0.0.</b> Use <code>path</code> instead.
+</td>
+</tr>
+<tr>
+<td>
+<pre>
+         "path": "/dir/file.lua"
        }
      },
 </pre>
 </td>
 <td>
-The name of the file.
-</td>
-</tr>
+The path to file from the root directory. Must not end in slash.
 <tr>
 <td>
 <pre>
@@ -337,7 +346,8 @@ The last time the package has been updated (UTC).
 
 # Changes
 Version | Changes
--------:|:--------------------------
+-------:|:-----------------------------------------
+`3.3.0` | Deprecated `dir` and `name`, added `path`.
 `3.0.0` | Removed `stats.downloads`.
 
 # See Also
