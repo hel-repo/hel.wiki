@@ -201,6 +201,11 @@ Cookie: ...
 <pre>
 HTTP/1.1 404 Not Found
 ...
+
+{"success": false,
+ "code": 404,
+ ...
+}
 </pre>
 </td>
 </tr>
